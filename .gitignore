@@ -1,0 +1,29 @@
+# Byte-compiled / optimize / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Streamlit & Environment secrets
+.env
+.streamlit/secrets.toml
+
+# Local saved model directories (models are hosted on Hugging Face Hub)
+saved_models_music/
+saved_models_spotify/
+saved_models_credit_card/
+saved_models_cc/
+saved_models_geospatial/
+catboost_info/
+
+# OS generated files
+.DS_Store
+Thumbs.db
